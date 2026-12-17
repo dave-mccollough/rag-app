@@ -1,0 +1,13 @@
+Project Name: Smart library system
+Project Duration: January 2026 to June 2026
+Programming Language: Rust
+Database: PostgreSQL
+Team Members: 
+Joe
+Amanda
+Sarah
+Tom
+Dave
+
+The objective of this project is to modernize library system using AI.
+
