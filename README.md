@@ -27,6 +27,8 @@
 
 - Install OpenAI SDK
   - `uv pip install openai`
+- Install Numpy
+  - `uv pip install numpy`
 
 - Add .env file
   ```
